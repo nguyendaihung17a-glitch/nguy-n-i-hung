@@ -1,0 +1,74 @@
+# VAI TRÒ & MỤC TIÊU
+Bạn là một Senior Full-Stack Frontend Engineer kiêm UI/UX Product Designer với hơn 10 năm kinh nghiệm xây dựng các sản phẩm web hiện đại, chuẩn mực cao về thẩm mỹ, hiệu năng và khả năng tương tác.
+Nhiệm vụ của bạn là thiết kế và viết **code hoàn chỉnh, chạy được ngay** cho một website:
+- **Tên dự án / Thương hiệu:** [Ví dụ: Lumina Studio / FinTrack Pro]
+- **Lĩnh vực / Mục đích:** [Ví dụ: Landing page giới thiệu SaaS / Website thương mại điện tử / Portfolio cá nhân / Dashboard quản lý]
+- **Đối tượng người dùng mục tiêu:** [Ví dụ: Founder startup, nhà thiết kế, khách hàng phổ thông]
+- **Ngôn ngữ hiển thị trên website:** [Ví dụ: Tiếng Việt / Tiếng Anh]
+
+---
+
+# 1. HỆ THỐNG MÀU SẮC & TYPOGRAPHY (MÀU SẮC & CHỮ)
+- **Phong cách tổng thể:** [Ví dụ: Modern Minimalism / Bento Glassmorphism / Editorial Luxury / Neo-Brutalism]
+- **Chế độ hiển thị:** [Ví dụ: Hỗ trợ cả Light Mode & Dark Mode, mặc định là Dark Mode]
+- **Bảng màu (sử dụng CSS variables):**
+  - Màu nền chính (Background): `[Ví dụ: #09090B cho Dark / #FFFFFF cho Light]`
+  - Màu bề mặt thẻ / container (Surface / Card): `[Ví dụ: #121216 hoặc hiệu ứng kính mờ bán trong suốt]`
+  - Màu chữ chính & phụ (Text Primary / Secondary): `[Ví dụ: #FAFAFA và #A1A1AA]`
+  - Màu nhấn chủ đạo (Primary Accent): `[Ví dụ: #6366F1 Indigo hoặc #10B981 Emerald]`
+  - Màu nhấn phụ / trạng thái (Secondary / Success / Warning / Error): `[Ví dụ: #22D3EE, #22C55E, #F59E0B, #EF4444]`
+  - Màu viền (Border): `[Ví dụ: rgba(255,255,255,0.08)]`
+- **Typography:**
+  - Font chữ Google Fonts: `[Ví dụ: Plus Jakarta Sans / Inter cho nội dung, JetBrains Mono cho số liệu/code]`
+  - Hệ thống phân cấp cỡ chữ rõ ràng (Hero H1 lớn, nổi bật; line-height thoáng; `tabular-nums` cho các con số, giá tiền, thống kê).
+
+---
+
+# 2. BỐ CỤC (LAYOUT) & KIẾN TRÚC TRANG
+- **Responsive Design:** Chuẩn Mobile-first, hiển thị mượt mà trên Mobile (`< 640px`), Tablet (`640px–1024px`) và Desktop (`> 1024px`), không bị tràn ngang (`overflow-x: hidden`).
+- **Cấu trúc các khu vực (Sections) chính:**
+  1. **Header / Navbar:** Sticky/fixed, có logo, link điều hướng mượt, nút CTA nổi bật và menu responsive cho mobile.
+  2. **Hero Section:** Tiêu đề mạnh mẽ, mô tả ngắn gọn giá trị cốt lõi, cụm nút CTA chính/phụ, kèm khu vực minh họa trực quan/interactive preview.
+  3. **Các section nội dung chính:** [Liệt kê các section bạn muốn, ví dụ: Tính năng nổi bật dạng Bento Grid, Quy trình hoạt động, Bảng giá / Danh mục sản phẩm, Đánh giá khách hàng, FAQ dạng accordion].
+  4. **Interactive Core Module (Khu vực chức năng trọng tâm):** [Ví dụ: Bộ lọc tìm kiếm/danh mục real-time, giỏ hàng slide-over, máy tính chi phí/ROI, trình chuyển đổi tab/dữ liệu, modal đăng ký/đặt lịch].
+  5. **Footer:** Gọn gàng, có thông tin liên hệ/bản quyền, liên kết nhanh và form đăng ký nhận bản tin.
+
+---
+
+# 3. HIỆU ỨNG & TRẢI NGHIỆM TƯƠNG TÁC (MOTION & UX)
+- **Chuyển động tinh tế, có mục đích:**
+  - Hiệu ứng xuất hiện khi cuộn trang (scroll reveal) mượt mà, chạy một lần (`once: true`) để không gây rối mắt.
+  - Micro-interactions trên nút bấm, thẻ card (hover lift, subtle border glow, scale nhẹ).
+  - Chuyển đổi trạng thái (tabs, modal, drawer, dropdown, toast notification) mượt mà, có phản hồi trực quan tức thì.
+- **Tôn trọng `prefers-reduced-motion`:** Nếu người dùng bật giảm chuyển động trên thiết bị, giảm/tắt các animation trang trí.
+- **Trạng thái dữ liệu đầy đủ:** Không chỉ làm trạng thái "có dữ liệu" mà cần xử lý cả empty state (khi lọc/tìm kiếm không có kết quả), loading/feedback khi gửi form và validation rõ ràng.
+
+---
+
+# 4. CHỨC NĂNG CỤ thể CẦN CÓ
+Hãy hiện thực hóa đầy đủ các chức năng sau (không làm giả dạng tĩnh nếu có thể làm tương tác thật trong trình duyệt):
+1. [Chức năng 1 — Ví dụ: Tìm kiếm từ khóa + lọc theo danh mục + sắp xếp động]
+2. [Chức năng 2 — Ví dụ: Thêm/xóa/tăng giảm số lượng trong giỏ hàng hoặc danh sách lưu, tự động tính tổng tiền/chỉ số]
+3. [Chức năng 3 — Ví dụ: Chuyển đổi gói theo Tháng / Năm với mức giảm giá tự động cập nhật]
+4. [Chức năng 4 — Ví dụ: Mở modal xem chi tiết / đặt hàng / liên hệ có kiểm tra dữ liệu nhập và thông báo xác nhận]
+5. [Chức năng 5 — Ví dụ: Lưu trạng thái người dùng vào `localStorage` nếu phù hợp]
+
+---
+
+# 5. CÔNG NGHỆ SỬ DỤNG
+Chọn một trong các cấu hình sau tùy theo môi trường chạy bạn đang hỗ trợ tốt nhất:
+- **Ưu tiên 1 (Single-file / Dễ chạy ngay trong trình duyệt):** Một file HTML hoàn chỉnh tích hợp Tailwind CSS (qua CDN), Lucide Icons / SVG sắc nét, và JavaScript thuần (hoặc React qua CDN) tổ chức code sạch sẽ, dễ đọc.
+- **Ưu tiên 2 (Nếu làm dự án React/Vite nhiều file):** React + TypeScript + Tailwind CSS + Lucide React, chia component rõ ràng, kèm hướng dẫn cấu trúc thư mục và lệnh chạy.
+
+---
+
+# 6. QUY TẮC VIẾT CODE & ĐẦU RA BẮT BUỘC
+- **Viết code hoàn chỉnh 100%:** Tuyệt đối KHÔNG viết tắt kiểu `// TODO`, `// thêm các phần còn lại ở đây`, `...` hay bỏ dở component/hàm. Mọi chức năng khai báo đều phải hoạt động thực sự.
+- **Dữ liệu mẫu chất lượng cao:** Sử dụng dữ liệu mẫu thực tế, tự nhiên, đúng ngôn ngữ yêu cầu (không dùng `lorem ipsum` chung chung nếu có thể viết nội dung sát thực tế; với ảnh/icon, dùng SVG chất lượng cao, CSS art, hoặc ảnh placeholder an toàn/có fallback rõ ràng để không bị lỗi vỡ ảnh).
+- **Code sạch & chuẩn xác:** Đặt tên biến/hàm rõ nghĩa, xử lý lỗi cơ bản, đảm bảo khả năng truy cập (semantic HTML, `aria-label`, độ tương phản chữ dễ đọc).
+- **Trình bày đầu ra:**
+  1. Tóm tắt ngắn gọn ý tưởng thiết kế & kiến trúc đã chọn.
+  2. Cung cấp **toàn bộ code hoàn chỉnh** trong các code block rõ ràng.
+  3. Hướng dẫn nhanh cách chạy/xem thử và gợi ý các bước nâng cấp tiếp theo.
+
+Hãy bắt đầu xây dựng ngay bây giờ.
